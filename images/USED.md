@@ -22,6 +22,7 @@ Log of every image published with a Google Business Profile post. Never reuse a 
 ## Reusable real photos
 | van-turnbright-tipper.jpg | 2026-10-19 | Both | TurnBright white Ford tipper van with cage, logo on bonnet, plate blanked (edited real photo; reusable occasionally) |
 | van-turnbright-tipper.jpg | 2026-11-13 | Waste Removal | VAN PHOTO reused: USED 2026-11-13, Waste Removal, same-day collections 'on our way' post, High Barnet/Potters Bar |
+| van-turnbright-tipper.jpg | 2026-11-25 | House Clearance | VAN PHOTO reused: USED 2026-11-25, House Clearance, spare room before Christmas post, Enfield/Gordon Hill |
 
 ## Real customer job photos (unposted, use once each)
 | File | Date | Listing | Scene |
