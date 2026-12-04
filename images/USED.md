@@ -26,6 +26,7 @@ Log of every image published with a Google Business Profile post. Never reuse a 
 | van-turnbright-tipper.jpg | 2026-11-13 | Waste Removal | VAN PHOTO reused: USED 2026-11-13, Waste Removal, same-day collections 'on our way' post, High Barnet/Potters Bar |
 | van-turnbright-tipper.jpg | 2026-11-25 | House Clearance | VAN PHOTO reused: USED 2026-11-25, House Clearance, spare room before Christmas post, Enfield/Gordon Hill |
 | 2026-12-02-house-clearance-garden-shed.jpg | 2026-12-02 | House Clearance | Generated: cramped wooden garden shed interior in winter light with old bicycle, paint tins on a bench, cardboard boxes, lawnmower, rush-seat chair, rolled rugs and plastic crates (POSTED 2026-12-02, House Clearance, shed clearance before the new year post, Finchley/Hampstead Garden Suburb) |
+| 2026-12-04-house-clearance-dining-room.jpg | 2026-12-04 | House Clearance | Generated: dated dining room of an empty-for-sale semi in winter daylight, mahogany table with mismatched chairs, dark sideboard, rolled rug and pile of curtains, boxes and stacked picture frames, beige carpet, pale green walls (POSTED 2026-12-04, House Clearance, estate agents/property ready for viewings post, Southgate/New Southgate) |
 
 ## Real customer job photos (unposted, use once each)
 | File | Date | Listing | Scene |
