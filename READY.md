@@ -10,7 +10,6 @@ Rules for captions: no phone numbers, no "from £50", no bed bugs, no "never fre
 | real-block-entrance-before-after.jpg | Block of flats entrance, bags/shelving/boards cleared, before/after side by side (building sign blurred) | BEFORE/AFTER. Communal area / block entrance clear-out for managing agents and landlords |
 | real-lounge-before-after.jpg | Packed lounge with floral sofa and boxes, then empty, clean room (looks like a real photo, not generated) | BEFORE/AFTER. Full house clearance after a bereavement or ready for sale |
 | real-storage-room-before-after.jpg | Storage room piled with bags and boxes, then cleared floor | BEFORE/AFTER. Storage room / spare room clear-out before a move |
-| real-conservatory-table-before-after.jpg | Conservatory table buried in boxes, then clear (box labels blurred) | BEFORE/AFTER. Decluttering before Christmas or before selling |
 | images/processed/2026-12-12-real-block-entrance-before-blurred.jpg + -after-blurred.jpg | Same block entrance as separate before and after shots | BEFORE/AFTER (2-photo post). Alternative to the collage, so don't use both |
 
 ## Priority 2: real single photos (house clearance)

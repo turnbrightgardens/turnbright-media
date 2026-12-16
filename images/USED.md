@@ -47,6 +47,7 @@ Log of every image published with a Google Business Profile post. Never reuse a 
 | 2026-10-26-real-van-side-cage.jpg | 2026-10-26 | Waste Removal | Side of white TurnBright tipper van with cage gate open, houses and trees behind; person cropped out, background plates out of frame/blurred (VAN PHOTO, reusable occasionally; USED 2026-10-28, Waste Removal, 'van to look out for' post, Golders Green/East Finchley) [IN WASTE REMOVAL GALLERY 2026-10-26; still usable once in a post if unposted] |
 | 2026-12-11-house-clearance-mattresses-front-path.jpg | 2026-12-11 | House Clearance | REAL customer job photo (from real-mattresses-front-path.jpg, sent by Nikolay 2026-12-09; EXIF-rotated, cropped 3:4 portrait 1080x1440): three grey single mattresses and a dust sheet against a rendered bay front by a red-brick wall, flattened flat-pack boxes and polystyrene on a concrete path (POSTED 2026-12-11, House Clearance, mattresses & flat-pack leftovers after a clear-out post, Hornsey/Harringay) |
 | real-mattresses-front-path.jpg | 2026-12-09 | House Clearance | Original of the above real photo (POSTED 2026-12-11 as 2026-12-11-house-clearance-mattresses-front-path.jpg) |
+| real-conservatory-table-before-after.jpg | 2026-12-16 | House Clearance | REAL customer job before/after collage (batch 2026-12-15): conservatory table buried in boxes, bags and packaging, then cleared (box labels blurred) (POSTED 2026-12-16, House Clearance, pre-Christmas declutter post, Finchley/Friern Barnet) |
 
 ## Real job videos
 | File | Date | Listing | Scene |
