@@ -49,6 +49,8 @@ Log of every image published with a Google Business Profile post. Never reuse a 
 | real-mattresses-front-path.jpg | 2026-12-09 | House Clearance | Original of the above real photo (POSTED 2026-12-11 as 2026-12-11-house-clearance-mattresses-front-path.jpg) |
 | real-conservatory-table-before-after.jpg | 2026-12-16 | House Clearance | REAL customer job before/after collage (batch 2026-12-15): conservatory table buried in boxes, bags and packaging, then cleared (box labels blurred) (POSTED 2026-12-16, House Clearance, pre-Christmas declutter post, Finchley/Friern Barnet) |
 
+| real-garage-before-after.jpg | 2026-12-18 | House Clearance | REAL customer job before/after collage (added 2026-12-17): cluttered garage with furniture, boxes, bags and rubbish on the floor, then cleared walkway with kept items neatly stacked to the side (POSTED 2026-12-18, House Clearance, garage clearance keeping wanted items post, Palmers Green/Bush Hill Park) |
+
 ## Real job videos
 | File | Date | Listing | Scene |
 |------|------|---------|-------|

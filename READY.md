@@ -12,7 +12,6 @@ Rules for captions: no phone numbers, no "from £50", no bed bugs, no "never fre
 | real-storage-room-before-after.jpg | Storage room piled with bags and boxes, then cleared floor | BEFORE/AFTER. Storage room / spare room clear-out before a move |
 | real-workshop-before-after.jpg | Packed workshop/outbuilding (cluttered shelves, workbench, bags, crates), then shelves and floor cleared (added 2026-12-17) | BEFORE/AFTER. Workshop / outbuilding clear-out as part of a house clearance or before a sale |
 | real-shed-before-after.jpg | Shed crammed with tools, boards, bags and junk, then emptied to the bare floor (added 2026-12-17) | BEFORE/AFTER. Shed / outbuilding clearance in a house clearance. Frame as clearance only, never gardening |
-| real-garage-before-after.jpg | Cluttered garage (furniture, boxes, bags, rubbish on the floor), then cleared walkway with only kept items left (added 2026-12-17) | BEFORE/AFTER. Garage clearance, keeping what the client wants and taking the rest |
 | images/processed/2026-12-12-real-block-entrance-before-blurred.jpg + -after-blurred.jpg | Same block entrance as separate before and after shots | BEFORE/AFTER (2-photo post). Alternative to the collage, so don't use both |
 
 ## Priority 2: real single photos (house clearance)
