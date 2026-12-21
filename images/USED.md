@@ -51,6 +51,8 @@ Log of every image published with a Google Business Profile post. Never reuse a 
 
 | real-garage-before-after.jpg | 2026-12-18 | House Clearance | REAL customer job before/after collage (added 2026-12-17): cluttered garage with furniture, boxes, bags and rubbish on the floor, then cleared walkway with kept items neatly stacked to the side (POSTED 2026-12-18, House Clearance, garage clearance keeping wanted items post, Palmers Green/Bush Hill Park) |
 
+| real-lounge-before-after.jpg | 2026-12-21 | House Clearance | REAL customer job before/after collage (batch 2026-12-15): packed lounge with floral sofa, wooden bookcases, coffee table, boxes and black bags, then empty, clean room (POSTED 2026-12-21, House Clearance, Monday Q&A post on turnaround time & insurance/waste carrier licence, Mill Hill/Edgware) |
+
 ## Real job videos
 | File | Date | Listing | Scene |
 |------|------|---------|-------|
