@@ -11,6 +11,7 @@ Rules for captions: no phone numbers, no "from £50", no bed bugs, no "never fre
 | real-workshop-before-after.jpg | Packed workshop/outbuilding (cluttered shelves, workbench, bags, crates), then shelves and floor cleared (added 2026-12-17) | BEFORE/AFTER. Workshop / outbuilding clear-out as part of a house clearance or before a sale |
 | real-shed-before-after.jpg | Shed crammed with tools, boards, bags and junk, then emptied to the bare floor (added 2026-12-17) | BEFORE/AFTER. Shed / outbuilding clearance in a house clearance. Frame as clearance only, never gardening |
 | images/processed/2026-12-12-real-block-entrance-before-blurred.jpg + -after-blurred.jpg | Same block entrance as separate before and after shots | BEFORE/AFTER (2-photo post). Alternative to the collage, so don't use both |
+| real-front-garden-boxes-before-after.jpg | Front garden/drive piled with flattened cardboard boxes, bags, crates and bins, then fully cleared, before/after side by side (web address on the parked white van blurred; added 2026-12-23) | BEFORE/AFTER. Front garden / outside clear-out as part of a house clearance. Also fine for Stories |
 
 ## Priority 2: real single photos (house clearance)
 | File | What it shows | Suggested angle |
