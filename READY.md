@@ -9,7 +9,6 @@ Rules for captions: no phone numbers, no "from £50", no bed bugs, no "never fre
 |---|---|---|
 | real-shed-before-after.jpg | Shed crammed with tools, boards, bags and junk, then emptied to the bare floor (added 2026-12-17) | BEFORE/AFTER. Shed / outbuilding clearance in a house clearance. Frame as clearance only, never gardening |
 | images/processed/2026-12-12-real-block-entrance-before-blurred.jpg + -after-blurred.jpg | Same block entrance as separate before and after shots | DO NOT USE: the collage version was posted 2026-12-28 |
-| real-sofa-driveway-before-after.jpg | Real customer job: sofa and armchair pieces removed from a front driveway, then the driveway cleared (house number blurred; added 2026-12-30) | BEFORE/AFTER. Furniture removal from a front driveway as part of a house clearance |
 
 ## Priority 2: real single photos (house clearance)
 | File | What it shows | Suggested angle |
